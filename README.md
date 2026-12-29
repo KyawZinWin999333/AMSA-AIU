@@ -1,10 +1,26 @@
-# AMSA AIU — Association Website
+﻿# AMSA AIU â€” Association Website
 
 **A real-world web platform supporting the Myanmar student community at Albukhary International University (AIU), Malaysia.**
 
-[Visit the live website](https://amsa-aiu.com/) · [View the source code](https://github.com/KyawZinWin999333/AMSA-AIU) · [Meet the development team](devteam.html)
+[Visit the live website](https://amsa-aiu.com/) Â· [View the source code](https://github.com/KyawZinWin999333/AMSA-AIU) Â· [Meet the development team](devteam.html)
 
-PHP · MySQL · HTML · CSS · JavaScript · Hostinger
+PHP Â· MySQL Â· HTML Â· CSS Â· JavaScript Â· Hostinger
+
+---
+
+## Website Preview
+
+### Homepage
+
+![AMSA AIU Homepage](screenshots/homepage.png)
+
+### Events and News
+
+![AMSA AIU Events](screenshots/events.png)
+
+### Achievements
+
+![AMSA AIU Achievements](screenshots/achievements.png)
 
 ---
 
@@ -55,28 +71,28 @@ The diagram represents the main application architecture included in this reposi
 
 ```text
 AMSA-AIU/
-├── assets/              # Custom chatbot styles and scripts
-├── config/              # Sanitized database configuration and shared helpers
-├── css/                 # Website styling and design system
-├── database/
-│   └── schema.sql       # Data-free database schema snapshot
-├── js/                  # Main frontend JavaScript
-├── lib/                 # Frontend libraries and supplied notices
-├── .env.example         # Example local environment settings
-├── index.php            # Main public application entry point
-├── events.php           # Events and news
-├── achievements.php     # Achievements
-├── fundraising.php      # Fundraising information
-├── contact.html         # Contact page
-├── contact_submit.php   # Contact submission handler
-├── contact_token.php    # Contact token endpoint
-├── devteam.html         # Development team and attribution
-└── README.md
+â”œâ”€â”€ assets/              # Custom chatbot styles and scripts
+â”œâ”€â”€ config/              # Sanitized database configuration and shared helpers
+â”œâ”€â”€ css/                 # Website styling and design system
+â”œâ”€â”€ database/
+â”‚   â””â”€â”€ schema.sql       # Data-free database schema snapshot
+â”œâ”€â”€ js/                  # Main frontend JavaScript
+â”œâ”€â”€ lib/                 # Frontend libraries and supplied notices
+â”œâ”€â”€ .env.example         # Example local environment settings
+â”œâ”€â”€ index.php            # Main public application entry point
+â”œâ”€â”€ events.php           # Events and news
+â”œâ”€â”€ achievements.php     # Achievements
+â”œâ”€â”€ fundraising.php      # Fundraising information
+â”œâ”€â”€ contact.html         # Contact page
+â”œâ”€â”€ contact_submit.php   # Contact submission handler
+â”œâ”€â”€ contact_token.php    # Contact token endpoint
+â”œâ”€â”€ devteam.html         # Development team and attribution
+â””â”€â”€ README.md
 ```
 
 ## My role
 
-**Kyaw Zin Win — Full Stack Developer**
+**Kyaw Zin Win â€” Full Stack Developer**
 
 I am credited as a Full Stack Developer on the association's [development team page](devteam.html). AMSA AIU is a collaborative project developed for a real student organization; the original development team retains its attribution.
 
@@ -124,3 +140,4 @@ Developed for the AIU Myanmar Students' Association at Albukhary International U
 Original contributors are credited in [devteam.html](devteam.html). Third-party libraries retain their supplied notices. Association-owned content and code remain subject to the relevant permissions; no additional open-source license is granted by this repository.
 
 **Official website:** https://amsa-aiu.com/
+
